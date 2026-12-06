@@ -1,0 +1,72 @@
+[   233s] mpc_nominal payload 0.0 mu 0.6: 0/30 falls
+[   237s] mpc_nominal payload 0.0 mu 0.3: 0/30 falls
+[   376s] mpc_nominal payload 0.0 mu 0.2: 30/30 falls
+[   443s] mpc_nominal payload 3.0 mu 0.6: 0/30 falls
+[   548s] mpc_nominal payload 3.0 mu 0.3: 0/30 falls
+[   560s] mpc_nominal payload 3.0 mu 0.2: 13/30 falls
+[   720s] mpc_nominal payload 6.0 mu 0.6: 0/30 falls
+[   736s] mpc_nominal payload 6.0 mu 0.3: 0/30 falls
+[   830s] mpc_nominal payload 6.0 mu 0.2: 18/30 falls
+[   939s] mpc_aware payload 0.0 mu 0.6: 0/30 falls
+[  1042s] mpc_aware payload 0.0 mu 0.3: 0/30 falls
+[  1176s] mpc_aware payload 0.0 mu 0.2: 0/30 falls
+[  1252s] mpc_aware payload 3.0 mu 0.6: 0/30 falls
+[  1361s] mpc_aware payload 3.0 mu 0.3: 0/30 falls
+[  1445s] mpc_aware payload 3.0 mu 0.2: 0/30 falls
+[  1534s] mpc_aware payload 6.0 mu 0.6: 0/30 falls
+[  1606s] mpc_aware payload 6.0 mu 0.3: 0/30 falls
+[  1653s] rl_flat payload 0.0 mu 0.6: 0/30 falls
+[  1705s] rl_flat payload 0.0 mu 0.3: 0/30 falls
+[  1710s] mpc_aware payload 6.0 mu 0.2: 0/30 falls
+[  1756s] rl_flat payload 0.0 mu 0.2: 0/30 falls
+[  1763s] rl_flat payload 3.0 mu 0.6: 0/30 falls
+[  1807s] rl_flat payload 3.0 mu 0.3: 0/30 falls
+[  1814s] rl_flat payload 3.0 mu 0.2: 0/30 falls
+[  1860s] rl_flat payload 6.0 mu 0.6: 0/30 falls
+[  1868s] rl_flat payload 6.0 mu 0.3: 0/30 falls
+[  1916s] rl_flat payload 6.0 mu 0.2: 0/30 falls
+[  1921s] rl_rough payload 0.0 mu 0.6: 0/30 falls
+[  1970s] rl_rough payload 0.0 mu 0.3: 0/30 falls
+[  1975s] rl_rough payload 0.0 mu 0.2: 0/30 falls
+[  2021s] rl_rough payload 3.0 mu 0.6: 0/30 falls
+[  2028s] rl_rough payload 3.0 mu 0.3: 0/30 falls
+[  2073s] rl_rough payload 3.0 mu 0.2: 0/30 falls
+[  2079s] rl_rough payload 6.0 mu 0.6: 0/30 falls
+[  2124s] rl_rough payload 6.0 mu 0.3: 0/30 falls
+[  2130s] rl_rough payload 6.0 mu 0.2: 0/30 falls
+{'controller': 'mpc_aware', 'payload_kg': 0.0, 'friction': 0.6, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.03620587618172497, 'vel_error_std': 0.009387634023246693, 'mean_vx_over_cmd': 0.9733761436943761, 'slip_events_per_10s': 212.0, 'slip_distance_m': 2.8918828037894895, 'mean_height': 0.29027747104456375}
+{'controller': 'mpc_nominal', 'payload_kg': 0.0, 'friction': 0.6, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.03620587618172497, 'vel_error_std': 0.009387634023246693, 'mean_vx_over_cmd': 0.9733761436943761, 'slip_events_per_10s': 212.0, 'slip_distance_m': 2.8918828037894895, 'mean_height': 0.29027747104456375}
+{'controller': 'rl_flat', 'payload_kg': 0.0, 'friction': 0.6, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.08499207774402731, 'vel_error_std': 0.01425950964225024, 'mean_vx_over_cmd': 0.9484184170468152, 'slip_events_per_10s': 145.83333333333334, 'slip_distance_m': 6.471464103521408, 'mean_height': 0.25317699370719005}
+{'controller': 'rl_rough', 'payload_kg': 0.0, 'friction': 0.6, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.124571104521855, 'vel_error_std': 0.03283659957454178, 'mean_vx_over_cmd': 0.7705853884853784, 'slip_events_per_10s': 209.26666666666668, 'slip_distance_m': 8.717626072195875, 'mean_height': 0.2363812926703953}
+{'controller': 'mpc_aware', 'payload_kg': 0.0, 'friction': 0.3, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.03761652745071691, 'vel_error_std': 0.012020989156386282, 'mean_vx_over_cmd': 0.9598323485890222, 'slip_events_per_10s': 282.1, 'slip_distance_m': 3.563184037962317, 'mean_height': 0.2897480792683192}
+{'controller': 'mpc_nominal', 'payload_kg': 0.0, 'friction': 0.3, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.038069114542499796, 'vel_error_std': 0.011886678294068365, 'mean_vx_over_cmd': 0.9626221146659477, 'slip_events_per_10s': 301.1666666666667, 'slip_distance_m': 4.0026891845953445, 'mean_height': 0.2895781176722477}
+{'controller': 'rl_flat', 'payload_kg': 0.0, 'friction': 0.3, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.0766992043131512, 'vel_error_std': 0.012807879302580547, 'mean_vx_over_cmd': 0.9310540300538407, 'slip_events_per_10s': 154.0, 'slip_distance_m': 8.267448078780042, 'mean_height': 0.25165540651506985}
+{'controller': 'rl_rough', 'payload_kg': 0.0, 'friction': 0.3, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.098790580396159, 'vel_error_std': 0.035638910181098646, 'mean_vx_over_cmd': 0.8365458649004862, 'slip_events_per_10s': 280.0, 'slip_distance_m': 11.821978902805926, 'mean_height': 0.23231138996797315}
+{'controller': 'mpc_aware', 'payload_kg': 0.0, 'friction': 0.2, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.04130572567952829, 'vel_error_std': 0.014953488903322994, 'mean_vx_over_cmd': 0.9387109098877371, 'slip_events_per_10s': 334.8, 'slip_distance_m': 4.337669161317959, 'mean_height': 0.2898704127721069}
+{'controller': 'mpc_nominal', 'payload_kg': 0.0, 'friction': 0.2, 'trials': 30, 'falls': 30, 'vel_error_mean': None, 'vel_error_std': None, 'mean_vx_over_cmd': None, 'slip_events_per_10s': 276.2884962833997, 'slip_distance_m': 5.027622505387795, 'mean_height': None}
+{'controller': 'rl_flat', 'payload_kg': 0.0, 'friction': 0.2, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.08184037794844752, 'vel_error_std': 0.014027644385038405, 'mean_vx_over_cmd': 0.8816905436972162, 'slip_events_per_10s': 165.8, 'slip_distance_m': 9.783957979205335, 'mean_height': 0.2504920126402188}
+{'controller': 'rl_rough', 'payload_kg': 0.0, 'friction': 0.2, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.10646549592133078, 'vel_error_std': 0.03635916211738522, 'mean_vx_over_cmd': 0.8143165178799767, 'slip_events_per_10s': 247.46666666666667, 'slip_distance_m': 14.441773302198584, 'mean_height': 0.23219466052273044}
+{'controller': 'mpc_aware', 'payload_kg': 3.0, 'friction': 0.6, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.03101047841958362, 'vel_error_std': 0.00775138003688545, 'mean_vx_over_cmd': 0.9850333108290613, 'slip_events_per_10s': 201.53333333333333, 'slip_distance_m': 2.8897231052036387, 'mean_height': 0.2852724323305681}
+{'controller': 'mpc_nominal', 'payload_kg': 3.0, 'friction': 0.6, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.03268374252546521, 'vel_error_std': 0.008925214206690506, 'mean_vx_over_cmd': 0.9745125383634136, 'slip_events_per_10s': 201.06666666666666, 'slip_distance_m': 2.84675404542294, 'mean_height': 0.2757291859016628}
+{'controller': 'rl_flat', 'payload_kg': 3.0, 'friction': 0.6, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.09349167887762738, 'vel_error_std': 0.02719889202118079, 'mean_vx_over_cmd': 0.8848169189759332, 'slip_events_per_10s': 133.63333333333333, 'slip_distance_m': 8.019483798323137, 'mean_height': 0.2432460329597346}
+{'controller': 'rl_rough', 'payload_kg': 3.0, 'friction': 0.6, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.1440372919747396, 'vel_error_std': 0.0496434369653947, 'mean_vx_over_cmd': 0.7271566899666834, 'slip_events_per_10s': 178.5, 'slip_distance_m': 9.20153256570779, 'mean_height': 0.2273851238509617}
+{'controller': 'mpc_aware', 'payload_kg': 3.0, 'friction': 0.3, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.032523629442117646, 'vel_error_std': 0.010657267773351315, 'mean_vx_over_cmd': 0.9737391845024373, 'slip_events_per_10s': 257.6666666666667, 'slip_distance_m': 3.4168700570448296, 'mean_height': 0.2845354305286339}
+{'controller': 'mpc_nominal', 'payload_kg': 3.0, 'friction': 0.3, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.035111092299495716, 'vel_error_std': 0.012130178518170432, 'mean_vx_over_cmd': 0.9616605625060556, 'slip_events_per_10s': 227.86666666666667, 'slip_distance_m': 3.3426090478284425, 'mean_height': 0.27488792636532516}
+{'controller': 'rl_flat', 'payload_kg': 3.0, 'friction': 0.3, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.08872607876071736, 'vel_error_std': 0.024336255331763108, 'mean_vx_over_cmd': 0.8758595949356235, 'slip_events_per_10s': 135.9, 'slip_distance_m': 9.459776617093723, 'mean_height': 0.24218877418590237}
+{'controller': 'rl_rough', 'payload_kg': 3.0, 'friction': 0.3, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.10776428031081813, 'vel_error_std': 0.043859242463478894, 'mean_vx_over_cmd': 0.8254030963046927, 'slip_events_per_10s': 230.83333333333334, 'slip_distance_m': 12.27856754996113, 'mean_height': 0.22318421634065821}
+{'controller': 'mpc_aware', 'payload_kg': 3.0, 'friction': 0.2, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.03496511209207218, 'vel_error_std': 0.013204766111398945, 'mean_vx_over_cmd': 0.9559876850922355, 'slip_events_per_10s': 323.5, 'slip_distance_m': 4.188453591322812, 'mean_height': 0.2844196441184076}
+{'controller': 'mpc_nominal', 'payload_kg': 3.0, 'friction': 0.2, 'trials': 30, 'falls': 13, 'vel_error_mean': 0.03917491811837684, 'vel_error_std': 0.006281290249250984, 'mean_vx_over_cmd': 0.9551480696075972, 'slip_events_per_10s': 281.78605688917776, 'slip_distance_m': 3.7860093615893478, 'mean_height': 0.2744660732189706}
+{'controller': 'rl_flat', 'payload_kg': 3.0, 'friction': 0.2, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.1007903024021723, 'vel_error_std': 0.023651703921065914, 'mean_vx_over_cmd': 0.8288493946033431, 'slip_events_per_10s': 142.73333333333332, 'slip_distance_m': 10.8881496679923, 'mean_height': 0.24140513348889445}
+{'controller': 'rl_rough', 'payload_kg': 3.0, 'friction': 0.2, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.11200875811538391, 'vel_error_std': 0.045793983602835354, 'mean_vx_over_cmd': 0.8012054406194449, 'slip_events_per_10s': 208.6, 'slip_distance_m': 15.002872985094125, 'mean_height': 0.2233091221904193}
+{'controller': 'mpc_aware', 'payload_kg': 6.0, 'friction': 0.6, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.02878433902218833, 'vel_error_std': 0.006755221240535744, 'mean_vx_over_cmd': 0.9927378429325162, 'slip_events_per_10s': 208.76666666666668, 'slip_distance_m': 2.983411810548844, 'mean_height': 0.2815762848345444}
+{'controller': 'mpc_nominal', 'payload_kg': 6.0, 'friction': 0.6, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.03214388003042237, 'vel_error_std': 0.008774114283667164, 'mean_vx_over_cmd': 0.9769134451792465, 'slip_events_per_10s': 206.56666666666666, 'slip_distance_m': 2.962090663965616, 'mean_height': 0.26228972054111993}
+{'controller': 'rl_flat', 'payload_kg': 6.0, 'friction': 0.6, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.1313526760655452, 'vel_error_std': 0.04397063504965821, 'mean_vx_over_cmd': 0.7840755772575281, 'slip_events_per_10s': 109.56666666666666, 'slip_distance_m': 11.342316525547178, 'mean_height': 0.2313110283557656}
+{'controller': 'rl_rough', 'payload_kg': 6.0, 'friction': 0.6, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.16117399521385795, 'vel_error_std': 0.059612773392029486, 'mean_vx_over_cmd': 0.6900171987017406, 'slip_events_per_10s': 150.26666666666668, 'slip_distance_m': 9.71933855653579, 'mean_height': 0.21777750178904035}
+{'controller': 'mpc_aware', 'payload_kg': 6.0, 'friction': 0.3, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.030298648079095453, 'vel_error_std': 0.00950126913264304, 'mean_vx_over_cmd': 0.9802236120547332, 'slip_events_per_10s': 227.53333333333333, 'slip_distance_m': 3.3734948179625315, 'mean_height': 0.2808079814119271}
+{'controller': 'mpc_nominal', 'payload_kg': 6.0, 'friction': 0.3, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.03552809278182596, 'vel_error_std': 0.012761765218978963, 'mean_vx_over_cmd': 0.9603550215856663, 'slip_events_per_10s': 215.33333333333334, 'slip_distance_m': 3.323086387428822, 'mean_height': 0.26131747417316115}
+{'controller': 'rl_flat', 'payload_kg': 6.0, 'friction': 0.3, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.11104654148493746, 'vel_error_std': 0.03943958631430649, 'mean_vx_over_cmd': 0.8237911158315441, 'slip_events_per_10s': 117.8, 'slip_distance_m': 11.210484506849156, 'mean_height': 0.2327749132946755}
+{'controller': 'rl_rough', 'payload_kg': 6.0, 'friction': 0.3, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.12028667571594505, 'vel_error_std': 0.056302789473314956, 'mean_vx_over_cmd': 0.8035952173477953, 'slip_events_per_10s': 139.66666666666666, 'slip_distance_m': 12.525966069449318, 'mean_height': 0.21308643350328982}
+{'controller': 'mpc_aware', 'payload_kg': 6.0, 'friction': 0.2, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.03277369087211512, 'vel_error_std': 0.011844508739681396, 'mean_vx_over_cmd': 0.9635504671066354, 'slip_events_per_10s': 308.56666666666666, 'slip_distance_m': 4.11410117362165, 'mean_height': 0.28054821909113253}
+{'controller': 'mpc_nominal', 'payload_kg': 6.0, 'friction': 0.2, 'trials': 30, 'falls': 18, 'vel_error_mean': 0.039719075179675455, 'vel_error_std': 0.009853200932115102, 'mean_vx_over_cmd': 0.9484138886130035, 'slip_events_per_10s': 249.23519070316686, 'slip_distance_m': 3.3517372860356844, 'mean_height': 0.26083269276862653}
+{'controller': 'rl_flat', 'payload_kg': 6.0, 'friction': 0.2, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.12543155742673548, 'vel_error_std': 0.03437368900694421, 'mean_vx_over_cmd': 0.7685869076418218, 'slip_events_per_10s': 123.53333333333333, 'slip_distance_m': 12.27590542877123, 'mean_height': 0.23223031422678667}
+{'controller': 'rl_rough', 'payload_kg': 6.0, 'friction': 0.2, 'trials': 30, 'falls': 0, 'vel_error_mean': 0.11689718328897648, 'vel_error_std': 0.05644164081661934, 'mean_vx_over_cmd': 0.7984433382884776, 'slip_events_per_10s': 191.4, 'slip_distance_m': 15.217598002768892, 'mean_height': 0.21393337291806472}

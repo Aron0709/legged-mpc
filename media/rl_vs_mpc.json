@@ -1,0 +1,10 @@
+{
+ "payload_kg": 6.0,
+ "friction": 0.2,
+ "seed": 1017,
+ "rule": "no seed where only the old one fell; largest error gap",
+ "old": "rl_flat",
+ "new": "mpc_aware",
+ "old_fell": false,
+ "new_fell": false
+}
