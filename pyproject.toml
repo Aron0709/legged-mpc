@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "legged-mpc"
+version = "0.1.0"
+description = "Convex MPC trot for a Unitree Go1 in MuJoCo, compared with a PPO policy"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+  "mujoco>=3.2",
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "osqp>=1.0",
+  "imageio>=2.34",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+# Only needed to run the PPO baseline policy from quadruped-rl.
+rl = ["stable-baselines3>=2.3", "torch>=2.2", "gymnasium>=1.0"]
+dev = ["pytest>=8", "mypy>=1.8", "ruff>=0.4"]
+
+[project.scripts]
+lmpc-eval = "legged_mpc.evaluate:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
